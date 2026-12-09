@@ -1,0 +1,42 @@
+{
+ "n_train": 851,
+ "n_test": 561,
+ "coef": [
+  7.811465379322781,
+  20.90166348505187,
+  4.440313097883959,
+  9.061599733913015,
+  24.56070162329602
+ ],
+ "features": [
+  "log_sb",
+  "log_rb",
+  "log_detour",
+  "log_free"
+ ],
+ "train_r2": 0.18594004146782173,
+ "test": {
+  "analytic": {
+   "accuracy": 0.910873440285205,
+   "mean_regret": 0.029106454938518368,
+   "worst_regret": 2.2839614373356705,
+   "reuse_rate": 0.40106951871657753
+  },
+  "learned": {
+   "accuracy": 0.7896613190730838,
+   "mean_regret": 0.21404299460390633,
+   "worst_regret": 7.178173719376392,
+   "reuse_rate": 0.26916221033868093
+  },
+  "hindsight": {
+   "accuracy": 1.0,
+   "mean_regret": 0.0,
+   "reuse_rate": 0.3404634581105169
+  },
+  "always_batch": {
+   "accuracy": 0.6595365418894831,
+   "mean_regret": 0.549760784354898,
+   "reuse_rate": 0.0
+  }
+ }
+}

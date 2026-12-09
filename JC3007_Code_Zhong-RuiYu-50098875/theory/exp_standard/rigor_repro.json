@@ -1,0 +1,81 @@
+{
+ "python": "3.8.3",
+ "numpy": "1.24.4",
+ "platform": "Windows-10-10.0.26100-SP0",
+ "cpu_count": 16,
+ "seed_function": "zlib.crc32 of the identifying fields, modulo 2**31",
+ "seed_fields": [
+  "inst",
+  "seq",
+  "setup"
+ ],
+ "seed_indices": {
+  "planners": [
+   0,
+   1,
+   2
+  ],
+  "sweep": [
+   0,
+   1,
+   2
+  ]
+ },
+ "train_families": [
+  "dao",
+  "sc1",
+  "wc3",
+  "bg512"
+ ],
+ "test_families": [
+  "street",
+  "maze",
+  "room"
+ ],
+ "excluded_families": {
+  "random": "largest free component 11-29 cells at side 16-32"
+ },
+ "excluded_rows": {
+  "kind": "test families are held out from the predictor; sweep uses all hostable families"
+ },
+ "stages": [
+  "features",
+  "planners",
+  "ablation",
+  "sweep",
+  "lambda",
+  "budget",
+  "factorial",
+  "timing"
+ ],
+ "commands": [
+  "python exp_rigor.py --stage features",
+  "python exp_rigor.py --stage planners",
+  "python exp_rigor.py --stage ablation",
+  "python exp_rigor.py --stage sweep",
+  "python exp_rigor.py --stage lambda",
+  "python exp_rigor.py --stage budget",
+  "python exp_rigor.py --stage factorial",
+  "python exp_rigor.py --stage timing"
+ ],
+ "outputs": [
+  "rigor_predictor.json",
+  "rigor_planners.json",
+  "rigor_ablation.json",
+  "rigor_sweep.json",
+  "rigor_lambda.json",
+  "rigor_budget.json",
+  "rigor_factorial.json",
+  "rigor_timing.json"
+ ],
+ "wall_clock_seconds": {
+  "features": 0,
+  "planners": 157,
+  "ablation": 40,
+  "sweep": 18,
+  "lambda": 3,
+  "budget": 4,
+  "factorial": 0,
+  "timing": 0
+ }
+}

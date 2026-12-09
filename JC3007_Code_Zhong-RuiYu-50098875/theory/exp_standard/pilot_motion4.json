@@ -1,0 +1,173 @@
+{
+ "lam": 0.2,
+ "rows": [
+  {
+   "fam": "street",
+   "map": "London_1_512.map",
+   "size": 16,
+   "motion": "eight-connected",
+   "S": 88.0,
+   "R": 9.0,
+   "B": 10.0,
+   "Cstar": 10.65685424949238,
+   "excess": 0.0,
+   "Q_star": 79.0
+  },
+  {
+   "fam": "street",
+   "map": "London_1_512.map",
+   "size": 16,
+   "motion": "four-connected",
+   "S": 88.0,
+   "R": 9.0,
+   "B": 30.0,
+   "Cstar": 13.0,
+   "excess": 0.0,
+   "Q_star": 3.761904761904762
+  },
+  {
+   "fam": "street",
+   "map": "London_1_512.map",
+   "size": 32,
+   "motion": "eight-connected",
+   "S": 290.0,
+   "R": 3.0,
+   "B": 19.0,
+   "Cstar": 21.313708498984763,
+   "excess": 0.0,
+   "Q_star": 17.9375
+  },
+  {
+   "fam": "street",
+   "map": "London_1_512.map",
+   "size": 32,
+   "motion": "four-connected",
+   "S": 290.0,
+   "R": 1.0,
+   "B": 125.0,
+   "Cstar": 26.0,
+   "excess": 0.0,
+   "Q_star": 2.3306451612903225
+  },
+  {
+   "fam": "street",
+   "map": "London_1_512.map",
+   "size": 48,
+   "motion": "eight-connected",
+   "S": 799.0,
+   "R": 3.0,
+   "B": 43.0,
+   "Cstar": 42.45584412271571,
+   "excess": 0.0,
+   "Q_star": 19.9
+  },
+  {
+   "fam": "street",
+   "map": "London_1_512.map",
+   "size": 48,
+   "motion": "four-connected",
+   "S": 799.0,
+   "R": 3.0,
+   "B": 371.0,
+   "Cstar": 53.0,
+   "excess": 0.0,
+   "Q_star": 2.1630434782608696
+  },
+  {
+   "fam": "maze",
+   "map": "maze512-2-0.map",
+   "size": 32,
+   "motion": "eight-connected",
+   "S": 281.0,
+   "R": 16.0,
+   "B": 178.0,
+   "Cstar": 64.97056274847712,
+   "excess": 0.0,
+   "Q_star": 1.6358024691358024
+  },
+  {
+   "fam": "maze",
+   "map": "maze512-2-0.map",
+   "size": 32,
+   "motion": "four-connected",
+   "S": 281.0,
+   "R": 16.0,
+   "B": 186.0,
+   "Cstar": 72.0,
+   "excess": 0.0,
+   "Q_star": 1.5588235294117647
+  },
+  {
+   "fam": "room",
+   "map": "32room_003.map",
+   "size": 16,
+   "motion": "eight-connected",
+   "S": 101.0,
+   "R": 4.0,
+   "B": 26.0,
+   "Cstar": 14.65685424949238,
+   "excess": 0.0,
+   "Q_star": 4.409090909090909
+  },
+  {
+   "fam": "room",
+   "map": "32room_003.map",
+   "size": 16,
+   "motion": "four-connected",
+   "S": 101.0,
+   "R": 4.0,
+   "B": 44.0,
+   "Cstar": 17.0,
+   "excess": 0.0,
+   "Q_star": 2.425
+  },
+  {
+   "fam": "room",
+   "map": "32room_003.map",
+   "size": 32,
+   "motion": "eight-connected",
+   "S": 218.0,
+   "R": 1.0,
+   "B": 21.0,
+   "Cstar": 21.071067811865476,
+   "excess": 2.220446049250313e-16,
+   "Q_star": 10.85
+  },
+  {
+   "fam": "room",
+   "map": "32room_003.map",
+   "size": 32,
+   "motion": "four-connected",
+   "S": 218.0,
+   "R": 1.0,
+   "B": 81.0,
+   "Cstar": 24.0,
+   "excess": 0.0,
+   "Q_star": 2.7125
+  },
+  {
+   "fam": "room",
+   "map": "32room_003.map",
+   "size": 48,
+   "motion": "eight-connected",
+   "S": 779.0,
+   "R": 1.0,
+   "B": 34.0,
+   "Cstar": 35.89949493661166,
+   "excess": 2.220446049250313e-16,
+   "Q_star": 23.575757575757574
+  },
+  {
+   "fam": "room",
+   "map": "32room_003.map",
+   "size": 48,
+   "motion": "four-connected",
+   "S": 779.0,
+   "R": 1.0,
+   "B": 128.0,
+   "Cstar": 40.0,
+   "excess": 0.0,
+   "Q_star": 6.125984251968504
+  }
+ ]
+}

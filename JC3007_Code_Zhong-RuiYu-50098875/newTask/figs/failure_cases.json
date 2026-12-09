@@ -1,0 +1,56 @@
+{
+ "lam": 0.2,
+ "cases": [
+  {
+   "fam": "room",
+   "map": "32room_005.map",
+   "size": 48,
+   "k": 1,
+   "Q": 8,
+   "seed": 0,
+   "exact_expansions": 82.0,
+   "proxy_expansions": 304.0,
+   "ratio": 3.707317073170732,
+   "exact_built": true,
+   "proxy_built": false,
+   "exact_decision_overhead": 1.0,
+   "path_cost_optimal": 41.55634918610403,
+   "path_cost_inflated": 41.55634918610404,
+   "changed_cells": 7
+  },
+  {
+   "fam": "room",
+   "map": "32room_003.map",
+   "size": 48,
+   "k": 1,
+   "Q": 8,
+   "seed": 2,
+   "exact_expansions": 74.0,
+   "proxy_expansions": 272.0,
+   "ratio": 3.675675675675676,
+   "exact_built": true,
+   "proxy_built": false,
+   "exact_decision_overhead": 1.0,
+   "path_cost_optimal": 35.89949493661166,
+   "path_cost_inflated": 35.89949493661167,
+   "changed_cells": 7
+  },
+  {
+   "fam": "street",
+   "map": "Berlin_1_512.map",
+   "size": 48,
+   "k": 1,
+   "Q": 8,
+   "seed": 0,
+   "exact_expansions": 86.0,
+   "proxy_expansions": 304.0,
+   "ratio": 3.5348837209302326,
+   "exact_built": true,
+   "proxy_built": false,
+   "exact_decision_overhead": 1.0,
+   "path_cost_optimal": 38.65685424949237,
+   "path_cost_inflated": 38.656854249492376,
+   "changed_cells": 7
+  }
+ ]
+}

@@ -1,0 +1,558 @@
+{
+ "rates": [
+  0.0,
+  0.001,
+  0.002,
+  0.005
+ ],
+ "queries": 6,
+ "lam": 0.2,
+ "rows": [
+  {
+   "file": "Complex.3dmap",
+   "detour": 1.1066769764277762,
+   "E0": 276,
+   "weight_gain": 15.333333333333334,
+   "mask_gain": 1.0,
+   "ever_wins": false,
+   "wins": [
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "file": "ED1.3dmap",
+   "detour": 1.2184380359768878,
+   "E0": 211,
+   "weight_gain": 4.3061224489795915,
+   "mask_gain": 1.0,
+   "ever_wins": false,
+   "wins": [
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "file": "A2.3dmap",
+   "detour": 1.125309724042867,
+   "E0": 721,
+   "weight_gain": 30.041666666666668,
+   "mask_gain": 1.0,
+   "ever_wins": false,
+   "wins": [
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "file": "A1.3dmap",
+   "detour": 1.070301732794686,
+   "E0": 113,
+   "weight_gain": 5.65,
+   "mask_gain": 1.0,
+   "ever_wins": false,
+   "wins": [
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "file": "EC2.3dmap",
+   "detour": 1.1075431541997962,
+   "E0": 399,
+   "weight_gain": 19.0,
+   "mask_gain": 1.0,
+   "ever_wins": false,
+   "wins": [
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "file": "A4.3dmap",
+   "detour": 1.2812300595046835,
+   "E0": 178,
+   "weight_gain": 2.022727272727273,
+   "mask_gain": 1.0,
+   "ever_wins": false,
+   "wins": [
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "file": "A3.3dmap",
+   "detour": 1.0225978310772654,
+   "E0": 19,
+   "weight_gain": 1.0555555555555556,
+   "mask_gain": 1.0,
+   "ever_wins": false,
+   "wins": [
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "file": "DA1.3dmap",
+   "detour": 1.0806606791146285,
+   "E0": 452,
+   "weight_gain": 23.789473684210527,
+   "mask_gain": 1.0,
+   "ever_wins": false,
+   "wins": [
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "file": "EE1.3dmap",
+   "detour": 1.1241216607412468,
+   "E0": 378,
+   "weight_gain": 21.0,
+   "mask_gain": 1.0,
+   "ever_wins": false,
+   "wins": [
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "file": "A5.3dmap",
+   "detour": 1.1252176590129117,
+   "E0": 310,
+   "weight_gain": 17.22222222222222,
+   "mask_gain": 1.0,
+   "ever_wins": false,
+   "wins": [
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "file": "EB2.3dmap",
+   "detour": 1.156175281086988,
+   "E0": 746,
+   "weight_gain": 14.346153846153847,
+   "mask_gain": 1.0,
+   "ever_wins": false,
+   "wins": [
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "file": "DB2.3dmap",
+   "detour": 1.0737506192132489,
+   "E0": 77,
+   "weight_gain": 5.133333333333334,
+   "mask_gain": 1.0,
+   "ever_wins": false,
+   "wins": [
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "file": "DC3.3dmap",
+   "detour": 1.1999368136514745,
+   "E0": 326,
+   "weight_gain": 6.791666666666667,
+   "mask_gain": 1.0,
+   "ever_wins": false,
+   "wins": [
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "file": "DA3.3dmap",
+   "detour": 1.1166422376908984,
+   "E0": 225,
+   "weight_gain": 8.035714285714286,
+   "mask_gain": 1.0,
+   "ever_wins": false,
+   "wins": [
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "file": "EC3.3dmap",
+   "detour": 1.101359979094479,
+   "E0": 94,
+   "weight_gain": 7.230769230769231,
+   "mask_gain": 1.0,
+   "ever_wins": false,
+   "wins": [
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "file": "EE2.3dmap",
+   "detour": 1.0735654662376983,
+   "E0": 284,
+   "weight_gain": 12.909090909090908,
+   "mask_gain": 1.0,
+   "ever_wins": false,
+   "wins": [
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "file": "EB1.3dmap",
+   "detour": 1.0655853346689168,
+   "E0": 94,
+   "weight_gain": 5.222222222222222,
+   "mask_gain": 1.0,
+   "ever_wins": false,
+   "wins": [
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "file": "DB1.3dmap",
+   "detour": 1.140799662225414,
+   "E0": 121,
+   "weight_gain": 6.368421052631579,
+   "mask_gain": 1.0,
+   "ever_wins": false,
+   "wins": [
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "file": "DA2.3dmap",
+   "detour": 1.0944992674049454,
+   "E0": 416,
+   "weight_gain": 21.894736842105264,
+   "mask_gain": 1.0,
+   "ever_wins": false,
+   "wins": [
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "file": "EC1.3dmap",
+   "detour": 1.2083268254824109,
+   "E0": 344,
+   "weight_gain": 4.3544303797468356,
+   "mask_gain": 1.0,
+   "ever_wins": false,
+   "wins": [
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "file": "DC1.3dmap",
+   "detour": 1.1692415538710137,
+   "E0": 138,
+   "weight_gain": 7.666666666666667,
+   "mask_gain": 1.0,
+   "ever_wins": false,
+   "wins": [
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "file": "DC2.3dmap",
+   "detour": 1.1050992330973493,
+   "E0": 195,
+   "weight_gain": 10.833333333333334,
+   "mask_gain": 1.0,
+   "ever_wins": false,
+   "wins": [
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "file": "BC1.3dmap",
+   "detour": 1.115055938636762,
+   "E0": 313,
+   "weight_gain": 9.78125,
+   "mask_gain": 1.0,
+   "ever_wins": false,
+   "wins": [
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "file": "Full2.3dmap",
+   "detour": 1.1238845504285275,
+   "E0": 974,
+   "weight_gain": 42.34782608695652,
+   "mask_gain": 1.0,
+   "ever_wins": false,
+   "wins": [
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "file": "BC2.3dmap",
+   "detour": 1.3009640896744825,
+   "E0": 328,
+   "weight_gain": 2.6666666666666665,
+   "mask_gain": 1.0,
+   "ever_wins": false,
+   "wins": [
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "file": "Full1.3dmap",
+   "detour": 1.1204023371340155,
+   "E0": 295,
+   "weight_gain": 17.352941176470587,
+   "mask_gain": 1.0,
+   "ever_wins": false,
+   "wins": [
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "file": "FB1.3dmap",
+   "detour": 1.1160310224606278,
+   "E0": 362,
+   "weight_gain": 15.73913043478261,
+   "mask_gain": 1.0,
+   "ever_wins": false,
+   "wins": [
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "file": "BA3.3dmap",
+   "detour": 1.0362529801350486,
+   "E0": 69,
+   "weight_gain": 3.2857142857142856,
+   "mask_gain": 1.0,
+   "ever_wins": false,
+   "wins": [
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "file": "BA1.3dmap",
+   "detour": 1.3015971680634932,
+   "E0": 128,
+   "weight_gain": 2.0,
+   "mask_gain": 1.0,
+   "ever_wins": false,
+   "wins": [
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "file": "Full3.3dmap",
+   "detour": 1.114784118760751,
+   "E0": 476,
+   "weight_gain": 17.0,
+   "mask_gain": 1.0,
+   "ever_wins": false,
+   "wins": [
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "file": "FB2.3dmap",
+   "detour": 1.165607438290225,
+   "E0": 142,
+   "weight_gain": 4.4375,
+   "mask_gain": 1.0,
+   "ever_wins": false,
+   "wins": [
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "file": "BB1.3dmap",
+   "detour": 1.1210976462736453,
+   "E0": 630,
+   "weight_gain": 28.636363636363637,
+   "mask_gain": 1.0,
+   "ever_wins": false,
+   "wins": [
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "file": "BB2.3dmap",
+   "detour": 1.0728369858435183,
+   "E0": 103,
+   "weight_gain": 8.583333333333334,
+   "mask_gain": 1.0,
+   "ever_wins": false,
+   "wins": [
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "file": "BA2.3dmap",
+   "detour": 1.1369175454883331,
+   "E0": 280,
+   "weight_gain": 10.37037037037037,
+   "mask_gain": 1.0,
+   "ever_wins": false,
+   "wins": [
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "file": "FA1.3dmap",
+   "detour": 1.1026695405918137,
+   "E0": 192,
+   "weight_gain": 9.6,
+   "mask_gain": 1.0,
+   "ever_wins": false,
+   "wins": [
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "file": "Full4.3dmap",
+   "detour": 1.3362737391983381,
+   "E0": 561,
+   "weight_gain": 1.9547038327526132,
+   "mask_gain": 1.0,
+   "ever_wins": false,
+   "wins": [
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "file": "FA2.3dmap",
+   "detour": 1.1268466858539599,
+   "E0": 84,
+   "weight_gain": 6.461538461538462,
+   "mask_gain": 1.0,
+   "ever_wins": false,
+   "wins": [
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "file": "FC1.3dmap",
+   "detour": 1.5117833827655156,
+   "E0": 1330,
+   "weight_gain": 1.1019055509527755,
+   "mask_gain": 1.0,
+   "ever_wins": true,
+   "wins": [
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "file": "FC2.3dmap",
+   "detour": 1.111022896009867,
+   "E0": 392,
+   "weight_gain": 21.77777777777778,
+   "mask_gain": 1.0,
+   "ever_wins": false,
+   "wins": [
+    false,
+    false,
+    false,
+    false
+   ]
+  }
+ ]
+}

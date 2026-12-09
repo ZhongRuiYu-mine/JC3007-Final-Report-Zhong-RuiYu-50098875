@@ -1,0 +1,5 @@
+# The experiment harness, the analysis and the numeric checker.
+numpy>=1.20
+
+# Only for the four figures (make_failure_fig.py, make_figs_rigor.py, make_voxel_fig.py).
+matplotlib>=3.4
